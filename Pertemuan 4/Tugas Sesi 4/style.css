@@ -1,0 +1,55 @@
+body {
+    width: 960px;
+}
+.header, .nav, .left, .content, .footer {
+    background-color: #14BCE6;
+    border: 1px solid rgb(255, 255, 255);
+    color: black;
+    /* font-variant: small-caps; */
+    text-align: center;
+}
+.header {
+    height: 90px;
+}
+.nav{
+    font-size: 2em;
+}
+.header, .nav, .footer {
+    width: 100%;
+}
+.nav {
+    height: 40px;
+    float: left;
+}
+.nav-left {
+    width: 11%;
+    float: left;
+}
+.left {
+    float: left;
+    width: 30%;
+    height: 305px;
+}
+.green {
+    background-color: #3efc0f;
+    margin: 10px;
+    height: 130px;
+}
+.red {
+    background-color: #c71585;
+    height: 70px;
+    margin: 10px;
+}
+.content {
+    float: left;
+    width: 69.6%;
+    height: 305px;
+}
+p {
+    margin: 10px;
+    text-align: justify ;
+}
+.footer {
+    clear: both;
+    height: 100px;
+}
