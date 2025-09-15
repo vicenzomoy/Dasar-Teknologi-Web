@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 960px;
+            background-color: chartreuse;
+        }
+        .header, .nav, .left, .content, .right, .footer {
+            background-color: #14BCE6;
+            border: 1px solid rgb(255, 255, 255);
+            color: white;
+            font-size: 2em;
+            font-variant: small-caps;
+            text-align: center;
+        }
+        .header, .nav, .footer {
+            width: 100%;
+        }
+        .nav {
+            height: 35px;
+        }
+        .left{
+            float: left;
+            height: 250px;
+            width: 20%;
+        }
+        .content {
+            float: left;
+            width: 59.5%;
+            height: 250px;
+        }
+        .right {
+            float: right;
+            width: 20%;
+            height: 250px;
+        }
+        .footer {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">HEADER</div>
+    <div class="nav">NAVIGATION</div>
+    <div class="left">LEFT SIDEBAR</div>
+    <div class="content">CONTENT</div>  
+    <div class="right">RIGHT SIDEBAR</div>
+    <div class="footer">FOOTER</div>
+</body>
+</html>
